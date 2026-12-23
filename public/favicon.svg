@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="tsBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B6DFF" />
+      <stop offset="55%" stop-color="#6C4DFF" />
+      <stop offset="100%" stop-color="#477BFF" />
+    </linearGradient>
+    <linearGradient id="tsShine" x1="12" y1="6" x2="38" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="tsDrop" x="8" y="10" width="48" height="48" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#28166D" flood-opacity="0.32" />
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#tsBg)" />
+  <rect x="6" y="6" width="52" height="24" rx="14" fill="url(#tsShine)" />
+  <g filter="url(#tsDrop)">
+    <rect x="17" y="17" width="13" height="13" rx="4.5" fill="#FFFFFF" />
+    <rect x="34" y="17" width="13" height="13" rx="4.5" fill="#E6E1FF" />
+    <rect x="17" y="34" width="13" height="13" rx="4.5" fill="#D4EAFF" />
+    <circle cx="40.5" cy="40.5" r="6.5" fill="#FFFFFF" />
+  </g>
+</svg>

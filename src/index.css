@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Noto Sans Devanagari", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-primary: #6C4DFF;
+  --color-brand-secondary: #477BFF;
+  --color-brand-accent: #A78BFA;
+  --color-canvas-light: #F8F9FF;
+  --color-canvas-dark: #10111A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F8F9FF;
+    color: #14162B;
+  }
+
+  html[lang="ne"] h1,
+  html[lang="ne"] h2,
+  html[lang="ne"] h3,
+  html[lang="ne"] .font-display {
+    line-height: 1.3;
+  }
+
+  html.dark {
+    background-color: #10111A;
+    color: #F3F4FC;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #6C4DFF;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.clay-surface {
+  background: linear-gradient(145deg, #FFFFFF 0%, #F4F5FF 100%);
+  box-shadow:
+    0 18px 40px -22px rgba(108, 77, 255, 0.22),
+    0 6px 14px -8px rgba(20, 22, 43, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.dark .clay-surface {
+  background: linear-gradient(145deg, #1B1E30 0%, #161826 100%);
+  box-shadow:
+    0 20px 44px -22px rgba(0, 0, 0, 0.65),
+    0 6px 14px -8px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.hero-mesh {
+  background-image:
+    radial-gradient(48% 52% at 15% 18%, rgba(108, 77, 255, 0.16) 0%, rgba(108, 77, 255, 0) 70%),
+    radial-gradient(44% 48% at 86% 20%, rgba(71, 123, 255, 0.16) 0%, rgba(71, 123, 255, 0) 70%),
+    radial-gradient(40% 42% at 52% 90%, rgba(167, 139, 250, 0.14) 0%, rgba(167, 139, 250, 0) 70%);
+}
+
+.dark .hero-mesh {
+  background-image:
+    radial-gradient(48% 52% at 15% 18%, rgba(108, 77, 255, 0.24) 0%, rgba(108, 77, 255, 0) 70%),
+    radial-gradient(44% 48% at 86% 20%, rgba(71, 123, 255, 0.2) 0%, rgba(71, 123, 255, 0) 70%),
+    radial-gradient(40% 42% at 52% 90%, rgba(167, 139, 250, 0.14) 0%, rgba(167, 139, 250, 0) 70%);
+}
+
+.clay-button-primary {
+  background: linear-gradient(135deg, #6C4DFF 0%, #477BFF 100%);
+  box-shadow:
+    0 12px 24px -10px rgba(108, 77, 255, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.clay-button-primary:hover {
+  filter: brightness(1.05);
+  box-shadow:
+    0 16px 28px -10px rgba(108, 77, 255, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.glass-nav {
+  background: rgba(248, 249, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.dark .glass-nav {
+  background: rgba(16, 17, 26, 0.84);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom range slider for compressor */
+input[type="range"].ts-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #E2E5F4;
+  cursor: pointer;
+}
+.dark input[type="range"].ts-slider {
+  background: #2A2D45;
+}
+input[type="range"].ts-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #6C4DFF, #477BFF);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 4px 10px rgba(108, 77, 255, 0.45);
+}
+input[type="range"].ts-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #6C4DFF, #477BFF);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 4px 10px rgba(108, 77, 255, 0.45);
+}

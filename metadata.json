@@ -1,0 +1,6 @@
+{
+  "name": "ToolSathi",
+  "description": "Your Everyday Tools, All in One Place. Free, fast, browser-based utilities for PDFs, images, text, calculations, Nepali BS–AD dates, and NEB GPA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

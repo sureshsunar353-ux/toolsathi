@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToolSathi — Your Everyday Tools, All in One Place</title>
+    <meta
+      name="description"
+      content="Free, fast, browser-based utility tools for PDFs, images, QR codes, text, calculations, Nepali BS–AD date conversion, and NEB GPA. Your files never leave your device."
+    />
+    <meta name="theme-color" content="#6C4DFF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ToolSathi" />
+    <meta property="og:title" content="ToolSathi — Your Everyday Tools, All in One Place" />
+    <meta
+      property="og:description"
+      content="Convert, compress, generate QR codes, calculate, and simplify daily tasks with free browser-based PDF, image, text, Nepali calendar, and student tools."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ToolSathi — Your Everyday Tools, All in One Place" />
+    <meta
+      name="twitter:description"
+      content="Convert, compress, generate QR codes, calculate, and simplify daily tasks with free browser-based PDF, image, text, Nepali calendar, and student tools."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('toolsathi_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ToolSathi",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "Free, fast, browser-based utility tools for PDFs, images, text, calculations, Nepali BS-AD date conversion, and NEB GPA.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8F9FF] text-[#14162B] dark:bg-[#10111A] dark:text-[#F3F4FC] antialiased selection:bg-[#6C4DFF]/20 selection:text-[#6C4DFF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

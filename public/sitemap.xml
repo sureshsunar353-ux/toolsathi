@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://toolsathi.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/categories</loc><priority>0.8</priority></url>
+  <url><loc>https://toolsathi.netlify.app/favorites</loc><priority>0.6</priority></url>
+  <url><loc>https://toolsathi.netlify.app/about</loc><priority>0.5</priority></url>
+  <url><loc>https://toolsathi.netlify.app/privacy</loc><priority>0.5</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/image-to-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/merge-pdf</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/image-compressor</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/image-resizer</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/word-counter</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/nepali-date-converter</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/gpa-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/percentage-calculator</loc><priority>0.9</priority></url>
+  <url><loc>https://toolsathi.netlify.app/tools/qr-code-generator</loc><priority>0.95</priority></url>
+  <url><loc>https://toolsathi.netlify.app/categories/utility</loc><priority>0.8</priority></url>
+</urlset>
